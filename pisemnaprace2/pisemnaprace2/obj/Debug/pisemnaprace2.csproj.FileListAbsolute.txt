@@ -1,0 +1,8 @@
+H:\PVA3\pisemnaprace2\pisemnaprace2\obj\Debug\pisemnaprace2.csproj.AssemblyReference.cache
+H:\PVA3\pisemnaprace2\pisemnaprace2\obj\Debug\pisemnaprace2.csproj.CoreCompileInputs.cache
+H:\PVA3\pisemnaprace2\pisemnaprace2\bin\Debug\pisemnaprace2.exe.config
+H:\PVA3\pisemnaprace2\pisemnaprace2\bin\Debug\pisemnaprace2.exe
+H:\PVA3\pisemnaprace2\pisemnaprace2\bin\Debug\pisemnaprace2.pdb
+H:\PVA3\pisemnaprace2\pisemnaprace2\obj\Debug\pisemnaprace2.exe
+H:\PVA3\pisemnaprace2\pisemnaprace2\obj\Debug\pisemnaprace2.pdb
+H:\PVA3\pisemnaprace2\pisemnaprace2\obj\Debug\pisemnaprace2.exe.config
